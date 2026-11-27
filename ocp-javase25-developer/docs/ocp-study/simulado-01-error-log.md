@@ -1,4 +1,4 @@
-# Error Log — OCP Java SE 25 (1Z0-831)
+# Error Log — Simulado 01 · OCP Java SE 25 (1Z0-831)
 
 > Registro de erros dos simulados, organizado por tópico do exame.
 > Para cada erro: **o que marquei → gabarito → armadilha → regra para fixar → onde revisar**.

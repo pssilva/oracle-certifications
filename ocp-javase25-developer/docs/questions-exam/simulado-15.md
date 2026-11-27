@@ -1124,7 +1124,7 @@ F. You can access a private constructor with the main() method in the same class
 
 ## Folha de respostas
 
-Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/error-log.md`.
+Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/simulado-15-error-log.md`.
 
 | # | Tópico | Fonte | Resposta | Gabarito | ✔/✘ |
 |--:|---|---|---|---|:-:|

@@ -1116,7 +1116,7 @@ G. None of the above.
 
 ## Folha de respostas
 
-Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/error-log.md`.
+Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/simulado-01-error-log.md`.
 
 | # | Tópico | Fonte | Resposta      | Gabarito    | ✔/✘ |
 |--:|---|---|---------------|-------------|:---:|
@@ -1175,7 +1175,7 @@ Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Que
 
 **Resultado:** 16 / 50 (32%) · Tempo: 116 min · Data: 02/11/2026
 
-> Erros analisados por tópico em [`docs/ocp-study/error-log.md`](../ocp-study/error-log.md).
+> Erros analisados por tópico em [`docs/ocp-study/simulado-01-error-log.md`](../ocp-study/simulado-01-error-log.md).
 
 | Tópico | Acertos |
 |---|--------:|

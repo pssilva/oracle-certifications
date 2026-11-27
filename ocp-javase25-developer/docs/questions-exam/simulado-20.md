@@ -1188,7 +1188,7 @@ G. The code compiles but throws a NullPointerException at runtime.
 
 ## Folha de respostas
 
-Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/error-log.md`.
+Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/simulado-20-error-log.md`.
 
 | # | Tópico | Fonte | Resposta | Gabarito | ✔/✘ |
 |--:|---|---|---|---|:-:|

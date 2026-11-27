@@ -1106,7 +1106,7 @@ F. The code prints 4-4- if you remove the method static void execute(int num).
 
 ## Folha de respostas
 
-Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/error-log.md`.
+Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/simulado-18-error-log.md`.
 
 | # | Tópico | Fonte | Resposta | Gabarito | ✔/✘ |
 |--:|---|---|---|---|:-:|

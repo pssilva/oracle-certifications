@@ -1059,72 +1059,72 @@ F. None of the above.
 
 ## Folha de respostas
 
-Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/error-log.md`.
+Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/simulado-02-error-log.md`.
 
 | # | Tópico | Fonte | Resposta | Gabarito | ✔/✘ |
 |--:|---|---|---|---|:-:|
-| 01 | T2 | `02-making-decisions/QCAP03_07` | | | |
-| 02 | T4 | `04-exceptions-localization/QCAP11_26` | | | |
-| 03 | T8 | `13-concurrency/QCAP13_16` | | | |
-| 04 | T1 | `14-operators/QCAP02_11` | | | |
-| 05 | T9 | `09-io-api/QCAP14_09` | | | |
-| 06 | T8 | `13-concurrency/QCAP13_20` | | | |
-| 07 | T6 | `07-streams/QCAP10_11` | | | |
-| 08 | T10 | `04-exceptions-localization/QCAP11_08` | | | |
-| 09 | T5 | `05-collections-generics/QCAP09_03` | | | |
-| 10 | T3 | `03-methods/QCAP05_03` | | | |
-| 11 | T6 | `06-lambdas-functional-interfaces/QCAP08_13` | | | |
-| 12 | T4 | `04-exceptions-localization/QCAP11_20` | | | |
-| 13 | T2 | `02-making-decisions/QCAP03_04` | | | |
-| 14 | T6 | `06-lambdas-functional-interfaces/QCAP08_12` | | | |
-| 15 | T6 | `06-lambdas-functional-interfaces/QCAP08_19` | | | |
-| 16 | T4 | `04-exceptions-localization/QCAP11_07` | | | |
-| 17 | T6 | `06-lambdas-functional-interfaces/QCAP08_10` | | | |
-| 18 | T2 | `02-making-decisions/QCAP03_01` | | | |
-| 19 | T9 | `09-io-api/QCAP14_17` | | | |
-| 20 | T3 | `01-beyond-classes/QCAP07_07` | | | |
-| 21 | T1 | `14-operators/QCAP02_20` | | | |
-| 22 | T6 | `06-lambdas-functional-interfaces/QCAP08_04` | | | |
-| 23 | T1 | `14-operators/QCAP02_14` | | | |
-| 24 | T1 | `01-building-blocks/QCAP01_14` | | | |
-| 25 | T7 | `11-modules/QCAP12_19` | | | |
-| 26 | T5 | `05-collections-generics/QCAP09_20` | | | |
-| 27 | T9 | `09-io-api/QCAP14_08` | | | |
-| 28 | T7 | `11-modules/QCAP12_12` | | | |
-| 29 | T3 | `01-class-design/QCAP06_16` | | | |
-| 30 | T1 | `14-operators/QCAP02_02` | | | |
-| 31 | T5 | `05-collections-generics/QCAP09_07` | | | |
-| 32 | T3 | `01-class-design/QCAP06_03` | | | |
-| 33 | T4 | `04-exceptions-localization/QCAP11_13` | | | |
-| 34 | T3 | `01-beyond-classes/QCAP07_06` | | | |
-| 35 | T3 | `01-class-design/QCAP06_19` | | | |
-| 36 | T3 | `01-beyond-classes/QCAP07_24` | | | |
-| 37 | T3 | `01-beyond-classes/QCAP07_05` | | | |
-| 38 | T5 | `05-collections-generics/QCAP09_08` | | | |
-| 39 | T8 | `13-concurrency/QCAP13_17` | | | |
-| 40 | T6 | `07-streams/QCAP10_09` | | | |
-| 41 | T10 | `04-exceptions-localization/QCAP11_15` | | | |
-| 42 | T1 | `14-operators/QCAP02_06` | | | |
-| 43 | T7 | `11-modules/QCAP12_13` | | | |
-| 44 | T8 | `13-concurrency/QCAP13_19` | | | |
-| 45 | T2 | `02-making-decisions/QCAP03_16` | | | |
-| 46 | T5 | `05-collections-generics/QCAP09_21` | | | |
-| 47 | T7 | `11-modules/QCAP12_20` | | | |
-| 48 | T3 | `03-methods/QCAP05_04` | | | |
-| 49 | T3 | `03-methods/QCAP05_05` | | | |
-| 50 | T3 | `01-beyond-classes/QCAP07_25` | | | |
+| 01 | T2 | `02-making-decisions/QCAP03_07` | A,B,D| B,D|✘ |
+| 02 | T4 | `04-exceptions-localization/QCAP11_26` | C,F| B,F|✘ |
+| 03 | T8 | `13-concurrency/QCAP13_16` | D,E,F| A,D,E|✘ |
+| 04 | T1 | `14-operators/QCAP02_11` | C| D|✘|
+| 05 | T9 | `09-io-api/QCAP14_09` | C,F,H| D,F,H|✘ |
+| 06 | T8 | `13-concurrency/QCAP13_20` | E | F|✘ |
+| 07 | T6 | `07-streams/QCAP10_11` | B,D,E| B,C,E|✘ |
+| 08 | T10 | `04-exceptions-localization/QCAP11_08` | C| C|✔ |
+| 09 | T5 | `05-collections-generics/QCAP09_03` | A| B|✘ |
+| 10 | T3 | `03-methods/QCAP05_03` | A,D| A,D|✔ |
+| 11 | T6 | `06-lambdas-functional-interfaces/QCAP08_13` | E| E|✔ |
+| 12 | T4 | `04-exceptions-localization/QCAP11_20` | G| G|✔ |
+| 13 | T2 | `02-making-decisions/QCAP03_04` | A,C,D,E,F| A,D,F|✘ |
+| 14 | T6 | `06-lambdas-functional-interfaces/QCAP08_12` | B| A|✘ |
+| 15 | T6 | `06-lambdas-functional-interfaces/QCAP08_19` | A| F|✘ |
+| 16 | T4 | `04-exceptions-localization/QCAP11_07` | A,| E|✘ |
+| 17 | T6 | `06-lambdas-functional-interfaces/QCAP08_10` | C,D| A,B,C |✘ |
+| 18 | T2 | `02-making-decisions/QCAP03_01` | E| F|✘ |
+| 19 | T9 | `09-io-api/QCAP14_17` | A,E| B,C,E|✘ |
+| 20 | T3 | `01-beyond-classes/QCAP07_07` | B| E|✘ |
+| 21 | T1 | `14-operators/QCAP02_20` | A,C,E| A,D,E|✘ |
+| 22 | T6 | `06-lambdas-functional-interfaces/QCAP08_04` | A,F| A,F|✔ |
+| 23 | T1 | `14-operators/QCAP02_14` | C,D,E| B,E,G |✘ |
+| 24 | T1 | `01-building-blocks/QCAP01_14` | A,B,D,E| A,B,D,E |✔ |
+| 25 | T7 | `11-modules/QCAP12_19` | D| E|✘ |
+| 26 | T5 | `05-collections-generics/QCAP09_20` | F| F|✔ |
+| 27 | T9 | `09-io-api/QCAP14_08` | F| B|✘ |
+| 28 | T7 | `11-modules/QCAP12_12` | E,F| A,B,C,F|✘ |
+| 29 | T3 | `01-class-design/QCAP06_16` | B| D|✘ |
+| 30 | T1 | `14-operators/QCAP02_02` | A,E| A,B,D|✘ |
+| 31 | T5 | `05-collections-generics/QCAP09_07` | A,B,E| B,F|✘ |
+| 32 | T3 | `01-class-design/QCAP06_03` | B,E,F| B,C|✘ |
+| 33 | T4 | `04-exceptions-localization/QCAP11_13` | A,B,C,E,F| A,B|✘ |
+| 34 | T3 | `01-beyond-classes/QCAP07_06` | D| D,E|✘ |
+| 35 | T3 | `01-class-design/QCAP06_19` | C| F|✘ |
+| 36 | T3 | `01-beyond-classes/QCAP07_24` | B,D,E,F| B,E|✘ |
+| 37 | T3 | `01-beyond-classes/QCAP07_05` | C,F| E|✘ |
+| 38 | T5 | `05-collections-generics/QCAP09_08` | E| E|✔ |
+| 39 | T8 | `13-concurrency/QCAP13_17` | E| F|✘ |
+| 40 | T6 | `07-streams/QCAP10_09` | A,D| B,D|✘ |
+| 41 | T10 | `04-exceptions-localization/QCAP11_15` | A,C| C,D|✘ |
+| 42 | T1 | `14-operators/QCAP02_06` | E| F |✘ |
+| 43 | T7 | `11-modules/QCAP12_13` | B| D|✘ |
+| 44 | T8 | `13-concurrency/QCAP13_19` | A| E,G |✘ |
+| 45 | T2 | `02-making-decisions/QCAP03_16` | E| F|✘ |
+| 46 | T5 | `05-collections-generics/QCAP09_21` | B,D,F| B,D,F|✔ |
+| 47 | T7 | `11-modules/QCAP12_20` | G| A|✘ |
+| 48 | T3 | `03-methods/QCAP05_04` | A,B| A,B,C,E|✘ |
+| 49 | T3 | `03-methods/QCAP05_05` | C,D| A,C,D|✘ |
+| 50 | T3 | `01-beyond-classes/QCAP07_25` | D| B|✘ |
 
-**Resultado:** ___ / 50 (___%) · Tempo: ___ min · Data: ___/___/______
+**Resultado:** 9 / 50 (18%) · Tempo: 118 min · Data: 21/11/2026
 
 | Tópico | Acertos |
 |---|--:|
-| T1 Data, hora, texto, números e booleanos | ___ / 6 |
-| T2 Controle de fluxo | ___ / 4 |
-| T3 Princípios de orientação a objetos | ___ / 11 |
-| T4 Tratamento de exceções | ___ / 4 |
-| T5 Arrays e coleções | ___ / 5 |
-| T6 Streams e expressões lambda | ___ / 7 |
-| T7 Empacotamento e implantação | ___ / 4 |
-| T8 Concorrência (multithreading) | ___ / 4 |
-| T9 E/S (java.io e java.nio.file) | ___ / 3 |
-| T10 Localização | ___ / 2 |
+| T1 Data, hora, texto, números e booleanos | 1 / 6 |
+| T2 Controle de fluxo | 0 / 4 |
+| T3 Princípios de orientação a objetos | 1 / 11 |
+| T4 Tratamento de exceções | 1 / 4 |
+| T5 Arrays e coleções | 3 / 5 |
+| T6 Streams e expressões lambda | 2 / 7 |
+| T7 Empacotamento e implantação | 0 / 4 |
+| T8 Concorrência (multithreading) | 0 / 4 |
+| T9 E/S (java.io e java.nio.file) | 0 / 3 |
+| T10 Localização | 1 / 2 |

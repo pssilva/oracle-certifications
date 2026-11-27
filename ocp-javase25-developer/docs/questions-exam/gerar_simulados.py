@@ -137,7 +137,7 @@ def escrever_simulado(indice, questoes):
         "## Folha de respostas",
         "",
         "Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) "
-        "e registre os erros em `docs/ocp-study/error-log.md`.",
+        f"e registre os erros em `docs/ocp-study/simulado-{indice:02d}-error-log.md`.",
         "",
         "| # | Tópico | Fonte | Resposta | Gabarito | ✔/✘ |",
         "|--:|---|---|---|---|:-:|",

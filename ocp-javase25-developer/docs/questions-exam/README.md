@@ -65,8 +65,8 @@
 
 | Simulado | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | Resultado |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|---|
-| [Simulado 01](simulado-01.md) | 6 | 4 | 11 | 4 | 5 | 7 | 4 | 4 | 3 | 2 | ___ / 50 |
-| [Simulado 02](simulado-02.md) | 6 | 4 | 11 | 4 | 5 | 7 | 4 | 4 | 3 | 2 | ___ / 50 |
+| [Simulado 01](simulado-01.md) | 6 | 4 | 11 | 4 | 5 | 7 | 4 | 4 | 3 | 2 | [16 / 50](../ocp-study/simulado-01-error-log.md) |
+| [Simulado 02](simulado-02.md) | 6 | 4 | 11 | 4 | 5 | 7 | 4 | 4 | 3 | 2 | [9 / 50](../ocp-study/simulado-02-error-log.md) |
 | [Simulado 03](simulado-03.md) | 6 | 4 | 11 | 4 | 5 | 7 | 4 | 4 | 3 | 2 | ___ / 50 |
 | [Simulado 04](simulado-04.md) | 6 | 4 | 11 | 4 | 5 | 7 | 4 | 4 | 3 | 2 | ___ / 50 |
 | [Simulado 05](simulado-05.md) | 6 | 4 | 11 | 4 | 5 | 7 | 4 | 4 | 3 | 2 | ___ / 50 |

@@ -1,7 +1,7 @@
 # Diário de Estudos — 45 dias (13/09 → 27/10/2026) · 1Z0-831 Java SE 25
 
 Ordem de estudo = ordem dos capítulos do livro OCP 21 (ver "Mapa: Módulos × Tópicos" no [README da certificação](../README.md)).
-Checklist de objetivos: [objectives-checklist.md](objectives-checklist.md) · Erros: [error-log.md](../docs/ocp-study/error-log.md).
+Checklist de objetivos: [objectives-checklist.md](objectives-checklist.md) · Erros: [simulado-nn-error-log.md](../docs/ocp-study/) (ex.: [simulado-01](../docs/ocp-study/simulado-01-error-log.md), [simulado-02](../docs/ocp-study/simulado-02-error-log.md)).
 Commit ao fim de cada dia, no branch `estudos/dia-NN-<slug>`: `feat(estudos/dia-NN-<slug>) [módulo NN-...]: <tópico>`.
 
 **Início retroativo:** os dias 1–35 (13/09 → 17/10) foram reconstruídos a partir do histórico git (um commit por dia em
@@ -80,6 +80,6 @@ Formato do exame (fonte secundária, confirmar no MyLearn): 50 questões, 120 mi
 - Evidências geradas: (imagens em docs/feynman/<conceito>/evidencias/imgs, testes)
 - Questões: __ / __ (__%)
 - Lacunas abertas: ...
-- Erros registrados: MISTAKE-___ ... (docs/ocp-study/error-log.md)
+- Erros registrados: MISTAKE-___ ... (docs/ocp-study/simulado-nn-error-log.md)
 - Saída do dia (versão de 10 linhas OK? exemplo rodando com JDK 25?): sim / não
 ```

@@ -1093,7 +1093,7 @@ G. _1_3_5_0
 
 ## Folha de respostas
 
-Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/error-log.md`.
+Preencha **Resposta**; depois confira no livro (Apêndice *Answers to Review Questions*) e registre os erros em `docs/ocp-study/simulado-09-error-log.md`.
 
 | # | Tópico | Fonte | Resposta | Gabarito | ✔/✘ |
 |--:|---|---|---|---|:-:|
