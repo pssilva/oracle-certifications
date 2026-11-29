@@ -15,11 +15,9 @@ Base referêncial Livro: [OCP Oracle Certified Professional Java SE 21 Developer
 
 ```
 OCP Oracle Certified Professional Java SE 21 Developer
-» Chapter 6: Class Design
-» » Creating Immutable Objects
-» » » Objetivo do exame 1Z0-831: 3.4 Criar objetos imutáveis
-
-
+» Capítulo 6 ■ Projeto de Classes
+» » Apêndice ■ Respostas às Questões de Revisão
+» » » Capítulo 7 ■ Além das Classes (Respostas)
 ```
 
 ## Escrever à Mão (2-25 min)
@@ -41,8 +39,15 @@ Qual pegadinha?
 
 E tire uma foto de evidência e coloque na pasta: `01-class-design/docs/feynman/revisoes-simulados/evidencias/imgs`
 
-<!-- <img src="evidencias/imgs/evidencia-revisoes-simulados-4em1.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/> -->
+<img src="evidencias/imgs/evidencia-simulado-02-qcap06_03.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
 
+---
+
+<img src="evidencias/imgs/evidencia-simulado-02-qcap06_16.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
+
+---
+
+<img src="evidencias/imgs/evidencia-simulado-02-qcap06_19.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
 
 ## Explique em voz alta (25-40 min)
 
