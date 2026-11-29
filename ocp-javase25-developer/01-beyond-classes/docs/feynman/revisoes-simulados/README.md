@@ -39,7 +39,38 @@ Qual pegadinha?
 
 E tire uma foto de evidência e coloque na pasta: `01-beyond-classes/docs/feynman/revisoes-simulados/evidencias/imgs`
 
+#### Evidências Simulado 01
+
+<img src="evidencias/imgs/evidencia-simulado01-qcap07_14-2em1.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
+
+---
+
 <img src="evidencias/imgs/evidencia-erros-simulado01-qcap07_18-2em1.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
+
+---
+
+<img src="evidencias/imgs/evidencia-simulado01-qcap07_29-2em1.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
+
+#### Evidências Simulado 02
+
+<img src="evidencias/imgs/evidencia-simulado-02-qcap07_05.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
+
+---
+
+<img src="evidencias/imgs/evidencia-simulado-02-qcap07_06.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
+
+---
+
+<img src="evidencias/imgs/evidencia-simulado-02-qcap07_07.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
+
+---
+
+<img src="evidencias/imgs/evidencia-simulado-02-qcap07_24.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
+
+---
+
+<img src="evidencias/imgs/evidencia-simulado-02-qcap07_25.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
+
 
 ## Explique em voz alta (25-40 min)
 
