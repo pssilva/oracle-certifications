@@ -35,11 +35,27 @@ Qual pegadinha?
 
 ```
 
-### Evidências
+### Evidências 
 
 E tire uma foto de evidência e coloque na pasta: `03-methods/docs/feynman/revisoes-simulados/evidencias/imgs`
 
-<!-- <img src="evidencias/imgs/evidencia-revisoes-simulados-4em1.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/> -->
+#### Evidência Simulado 01
+
+<img src="evidencias/imgs/evidencia-simulado01-qcap05_01-2em1.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/> 
+
+---
+
+<img src="evidencias/imgs/evidencia-simulado01-qcap05_07-2em1.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/> 
+
+---
+
+#### Evidência Simulado 02
+
+<img src="evidencias/imgs/evidencia-simulado-02-qcap05_04.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/> 
+
+---
+
+<img src="evidencias/imgs/evidencia-simulado-02-qcap05_05.jpeg" alt="Conceito: Revisões Simulados" title="Revisões Simulados" style="width:250px;"/>
 
 
 ## Explique em voz alta (25-40 min)
