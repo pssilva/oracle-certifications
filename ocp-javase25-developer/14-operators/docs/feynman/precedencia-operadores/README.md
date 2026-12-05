@@ -42,13 +42,11 @@ Qual pegadinha?
 
 E tire uma foto de evidência e coloque na pasta: `14-operators/docs/feynman/precedencia-de-operadores/evidencias/imgs`
 
-<img src="evidencias/imgs/evidencia-precedencia-operadores.jpeg" alt="Conceito: Precedência de Operadores" title="Precedência de Operadores" style="width:250px;"/>
-
+<!-- <img src="../revisoes-simulados/evidencias/imgs/evidencia-simulado-02-qcap02_02.jpeg" alt="Conceito: Precedência de Operadores" title="Precedência de Operadores" style="width:250px;"/> -->
 
 ## Explique em voz alta (25-40 min)
 
 Explique sem consultas como se estivesse ensinando para um desenvolvedor Jr.
-
 
 ## Grave Áudio (40-50 min)
 
